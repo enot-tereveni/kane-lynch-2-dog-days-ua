@@ -1,8 +1,10 @@
 # Українізатор Kane & Lynch 2: Dog Days
 
+![Kane & Lynch 2: Dog Days](https://necro-raccoon.github.io/img/kane-lynch-2-dog-days-wide.jpg)
+
 Шанхай, дрібна справа й величезні неприємності. Двоє немолодих злочинців тікають від усього міста.
 
-## [Завантажити 1.0](https://github.com/Necro-raccoon/necro-raccoon.github.io/releases/download/kane-lynch-2-dog-days-1.0/UA_kane_lynch_2_dog_days_1.0.zip) (2,7 МБ)
+## [Завантажити 1.0](https://github.com/enot-tereveni/kane-lynch-2-dog-days-ua/releases/latest/download/UA_kane_lynch_2_dog_days.zip) (2,7 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/kane-lynch-2-dog-days.html).
 
