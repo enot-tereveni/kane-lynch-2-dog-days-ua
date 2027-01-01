@@ -4,7 +4,7 @@
 
 Шанхай, дрібна справа й величезні неприємності. Двоє немолодих злочинців тікають від усього міста.
 
-## [Завантажити 1.0](https://github.com/enot-tereveni/kane-lynch-2-dog-days-ua/releases/latest/download/UA_kane_lynch_2_dog_days.zip) (2,7 МБ)
+## [Завантажити 1.1](https://github.com/enot-tereveni/kane-lynch-2-dog-days-ua/releases/latest/download/UA_kane_lynch_2_dog_days.zip) (2,8 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/kane-lynch-2-dog-days.html).
 
@@ -19,6 +19,8 @@
 1. Закрийте гру й розпакуйте весь архів у будь-яку теку.
 2. Запустіть `Install_UA.bat`. Гру в стандартній теці Steam він знайде сам, інакше попросить показати, де вона лежить.
 3. У грі: Українська стоїть на місці англійської. Увімкніть субтитри в налаштуваннях відео.
+
+Linux і Steam Deck: у режимі робочого столу запустіть `Install_UA_Linux.sh` із того самого архіву.
 
 Прибрати переклад: `Uninstall_UA.bat`.
 
